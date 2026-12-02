@@ -1,0 +1,114 @@
+[
+ {
+  "a": "warfarin",
+  "b": "aspirin",
+  "s": 3,
+  "w": "Aspirin inhibits platelets and irritates the stomach, adding to the anticoagulant effect.|Much higher risk of serious bleeding.",
+  "ar": "خطر نزيف شديد مرتفع."
+ },
+ {
+  "a": "warfarin",
+  "b": "ibuprofen",
+  "s": 3,
+  "w": "NSAIDs impair platelets, irritate the stomach and may raise warfarin effect.|Higher risk of serious bleeding.",
+  "ar": "خطر نزيف شديد مرتفع."
+ },
+ {
+  "a": "warfarin",
+  "b": "diclofenac",
+  "s": 3,
+  "w": "NSAIDs impair platelets, irritate the stomach and may raise warfarin effect.|Higher risk of serious bleeding.",
+  "ar": "خطر نزيف شديد مرتفع."
+ },
+ {
+  "a": "warfarin",
+  "b": "paracetamol",
+  "s": 2,
+  "w": "Regular paracetamol use can raise INR in some patients.|Increased bleeding tendency; INR monitoring may be needed.",
+  "ar": "قد ترتفع نسبة INR وخطر النزيف."
+ },
+ {
+  "a": "aspirin",
+  "b": "ibuprofen",
+  "s": 2,
+  "w": "Ibuprofen can block aspirin’s antiplatelet action; both irritate the stomach.|Possible loss of heart-protective effect and more stomach bleeding.",
+  "ar": "قد يقل التأثير الواقي للقلب ويزيد نزيف المعدة."
+ },
+ {
+  "a": "diclofenac",
+  "b": "ibuprofen",
+  "s": 2,
+  "w": "Two NSAIDs add side effects without extra benefit.|Higher risk of stomach bleeding and kidney injury.",
+  "ar": "خطر أعلى لنزيف المعدة وإصابة الكلى."
+ },
+ {
+  "a": "simvastatin",
+  "b": "clarithromycin",
+  "s": 3,
+  "w": "Clarithromycin inhibits CYP3A4, which breaks down simvastatin.|Raised statin levels: muscle damage (rhabdomyolysis) and kidney injury.",
+  "ar": "تلف عضلي وإصابة الكلى."
+ },
+ {
+  "a": "sildenafil",
+  "b": "isosorbide",
+  "s": 3,
+  "w": "Both widen blood vessels through the nitric-oxide pathway.|Severe, potentially life-threatening drop in blood pressure.",
+  "ar": "هبوط شديد وخطير في ضغط الدم."
+ },
+ {
+  "a": "sildenafil",
+  "b": "nitroglycerin",
+  "s": 3,
+  "w": "Both widen blood vessels through the nitric-oxide pathway.|Severe, potentially life-threatening drop in blood pressure.",
+  "ar": "هبوط شديد وخطير في ضغط الدم."
+ },
+ {
+  "a": "lisinopril",
+  "b": "spironolactone",
+  "s": 2,
+  "w": "Both raise blood potassium.|Hyperkalaemia, which can cause dangerous heart rhythm problems.",
+  "ar": "ارتفاع البوتاسيوم واضطراب نظم القلب."
+ },
+ {
+  "a": "clopidogrel",
+  "b": "omeprazole",
+  "s": 2,
+  "w": "Omeprazole inhibits CYP2C19, needed to activate clopidogrel.|Reduced antiplatelet effect.",
+  "ar": "قلة فعالية الكلوبيدوجريل."
+ },
+ {
+  "a": "tramadol",
+  "b": "sertraline",
+  "s": 3,
+  "w": "Both increase serotonin activity; tramadol also lowers seizure threshold.|Risk of serotonin syndrome and seizures.",
+  "ar": "خطر متلازمة السيروتونين وتشنجات."
+ },
+ {
+  "a": "ciprofloxacin",
+  "b": "calcium",
+  "s": 2,
+  "w": "Calcium binds ciprofloxacin in the gut.|Less antibiotic absorbed; timing may need to be separated.",
+  "ar": "يقل امتصاص المضاد الحيوي."
+ },
+ {
+  "a": "levothyroxine",
+  "b": "calcium",
+  "s": 2,
+  "w": "Calcium binds levothyroxine in the gut.|Reduced thyroid hormone absorption.",
+  "ar": "يقل امتصاص الدواء."
+ },
+ {
+  "a": "digoxin",
+  "b": "amiodarone",
+  "s": 3,
+  "w": "Amiodarone raises digoxin levels.|Digoxin toxicity: nausea, vision changes, arrhythmia.",
+  "ar": "سمّية الديجوكسين واضطراب نظم القلب."
+ },
+ {
+  "a": "methotrexate",
+  "b": "ibuprofen",
+  "s": 3,
+  "w": "NSAIDs reduce kidney clearance of methotrexate.|Methotrexate toxicity (bone marrow, kidney, liver).",
+  "ar": "سمّية الميثوتريكسات."
+ }
+]
